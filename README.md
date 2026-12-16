@@ -1,7 +1,7 @@
 # Option B: Gibbs sampling, revisited 
 
 ### Note for transparency
-Some of us missed the primer with requirments for project 11 option B unitl late in the week. As a result, some of the design decisions are justified post-hoc. That being said, we think they are resonable. The pseudocode was also written after the code. 
+Code was written first in this project and some some of us missed the primer with requirments for project 11 option B unitl late in the week. As a result, the design decisions are justified post-hoc. That being said, we think they are resonable.
 
 # Introduction
 
